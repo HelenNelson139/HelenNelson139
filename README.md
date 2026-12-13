@@ -11,6 +11,6 @@ I am interested in Cloud Computing, DevOps, and Computer Networks.
 ## Contact
 
 - Email: 23521023@gm.uit.edu.vn  
-         nhelenastr@gmail.com
+         nhelenastra@gmail.com
 - GitHub: [HelenNelson139](https://github.com/HelenNelson139)
 - LinkedIn: [Ngọc Hoàng Thái](https://www.linkedin.com/in/nhelenastra)
